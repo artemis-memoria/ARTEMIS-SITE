@@ -4,7 +4,7 @@
   "buildCommand": null,
   "outputDirectory": "public",
   "redirects": [
-    { "source": "/baixar", "destination": "https://github.com/DONO-A-DEFINIR/ARTEMIS/releases/latest/download/ARTEMIS-Instalador.zip", "permanent": false }
+    { "source": "/baixar", "destination": "https://github.com/artemis-memoria/ARTEMIS/releases/latest/download/ARTEMIS-Instalador.zip", "permanent": false }
   ],
   "headers": [
     { "source": "/(.*)", "headers": [
