@@ -132,6 +132,19 @@ footer { display: flex; justify-content: space-between; gap: 40px; padding: 30px
 footer p { max-width: 34em; }
 footer p:first-child { display: flex; align-items: center; gap: 12px; }
 
+.legal { padding: 72px 0 96px; }
+.legal h2 { margin-top: 72px; font-size: 2rem; }
+.legal dl { margin: 40px 0 0; }
+.legal dl div { display: grid; grid-template-columns: 9em 1fr; gap: 24px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.legal dt { color: var(--mist); }
+.legal dd { margin: 0; }
+.legal > p { max-width: 44em; margin: 16px 0 28px; color: var(--mist); }
+.legal details { border-bottom: 1px solid var(--line); }
+.legal summary { padding: 16px 0; font-size: 1.125rem; font-weight: 600; cursor: pointer; }
+.legal ul { margin: 0; padding: 0 0 20px; list-style: none; }
+.legal li { display: flex; justify-content: space-between; gap: 24px; padding: 5px 0; color: var(--mist); overflow-wrap: anywhere; }
+.legal li span:last-child { text-align: right; }
+
 @media (max-width: 1000px) {
   .top nav { display: none; }
   .top .wrap { justify-content: space-between; }
