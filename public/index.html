@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ARTEMIS: a memória que as suas IAs dividem</title>
 <meta name="description" content="Programa para Windows que guarda o andamento dos seus projetos e faz o Claude Code, o Codex e o Antigravity continuarem de onde o outro parou.">
-<meta name="theme-color" content="#dfe7ef">
+<meta name="theme-color" content="#080d16">
 <meta property="og:title" content="ARTEMIS: a memória que as suas IAs dividem">
 <meta property="og:description" content="O que você resolve com uma IA, a outra já encontra anotado.">
 <meta property="og:type" content="website">
@@ -18,31 +18,47 @@
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
 
-<header class="top wrap">
-  <a class="brand" href="#conteudo"><img src="simbolo-96.png" alt="" width="34" height="34">ARTEMIS</a>
-  <nav aria-label="Seções">
-    <a href="#funciona">Como funciona</a>
-    <a href="#faz">O que faz</a>
-    <a href="#instalar">Como instalar</a>
-    <a href="#duvidas">Dúvidas</a>
-  </nav>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#conteudo"><img src="simbolo-96.png" alt="" width="32" height="32">ARTEMIS</a>
+    <nav aria-label="Seções">
+      <a href="#funciona">Como funciona</a>
+      <a href="#faz">O que faz</a>
+      <a href="#privacidade">Privacidade</a>
+      <a href="#instalar">Como instalar</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="button small" href="/baixar">Baixar</a>
+  </div>
 </header>
 
 <main id="conteudo">
-  <section class="hero wrap">
-    <div class="hero-text">
-      <h1>A memória que as suas IAs dividem</h1>
-      <p class="lead">Você conversa com o Claude Code hoje e com o Codex amanhã. A ARTEMIS anota o que foi feito, decidido e deixado para depois, e a próxima IA continua do ponto certo.</p>
-      <p class="get"><a class="button" href="/baixar">Baixar para Windows</a></p>
-      <p class="fine">Cerca de 67 MB. Não pede senha de administrador.</p>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-text">
+        <h1>A memória que as suas IAs dividem</h1>
+        <p class="lead">Você conversa com o Claude Code hoje e com o Codex amanhã. A ARTEMIS anota o que foi feito, decidido e deixado para depois, e a próxima IA continua do ponto certo.</p>
+        <div class="get">
+          <a class="button" href="/baixar">Baixar para Windows</a>
+          <a class="plain" href="#funciona">Ver como funciona</a>
+        </div>
+        <p class="fine">Gratuito por enquanto. Cerca de 67 MB, sem senha de administrador.</p>
+      </div>
+      <div class="sphere" data-esfera role="img" aria-label="A esfera da ARTEMIS girando: um núcleo de luz cercado por anéis"><img src="esfera.webp" alt="" width="900" height="900"></div>
     </div>
-    <img class="disc" src="simbolo.webp" alt="Símbolo da ARTEMIS: um núcleo de luz cercado por anéis, dentro de um aro de metal" width="980" height="980" fetchpriority="high">
   </section>
 
-  <section class="relay" id="funciona">
-    <div class="wrap">
-      <h2>Como funciona</h2>
-      <p class="intro">Um exemplo com três dias e três IAs. Escolha um dia e veja o que cada uma recebe da memória.</p>
+  <figure class="window wrap">
+    <img src="tela-grafo.webp" alt="Tela da ARTEMIS com o mapa dos projetos: a esfera no centro e, em volta, quatro projetos com as suas sessões, decisões e entregas" width="1600" height="941" loading="lazy">
+    <figcaption>O mapa da memória: cada ponto é um projeto, uma conversa, uma decisão ou uma entrega. Telas reais do programa, com projetos de exemplo.</figcaption>
+  </figure>
+
+  <section class="relay wrap" id="funciona">
+    <div class="head">
+      <h2>Três IAs, um projeto, nenhuma explicação repetida</h2>
+      <p>Um exemplo com o site de uma padaria. Escolha um dia e veja o que a memória entrega para cada IA.</p>
+    </div>
+    <div class="stage">
       <div class="days" role="tablist" aria-label="Dias do exemplo">
         <button role="tab" id="dia-1" aria-controls="cena" aria-selected="true">Segunda<span>Claude Code</span></button>
         <button role="tab" id="dia-2" aria-controls="cena" aria-selected="false" tabindex="-1">Terça<span>Codex</span></button>
@@ -62,37 +78,61 @@
           </ul>
         </div>
       </div>
-      <ol class="steps3">
-        <li><b>Você conversa como sempre.</b> A ARTEMIS fica perto do relógio do Windows e não interrompe.</li>
-        <li><b>Depois de uma hora sem mensagens, ela resume.</b> Guarda o que serve para retomar o trabalho e uma cópia do texto da conversa.</li>
-        <li><b>A próxima IA consulta.</b> No Claude Code e no Codex, os registros do assunto chegam junto com a sua mensagem.</li>
-      </ol>
     </div>
+    <ol class="flow">
+      <li><h3>Você conversa como sempre</h3><p>A ARTEMIS fica perto do relógio do Windows e não interrompe.</p></li>
+      <li><h3>Ela resume na pausa</h3><p>Depois de uma hora sem mensagens, guarda o que serve para retomar o trabalho e uma cópia do texto da conversa.</p></li>
+      <li><h3>A próxima IA consulta</h3><p>No Claude Code e no Codex, os registros do assunto chegam junto com a sua mensagem.</p></li>
+    </ol>
   </section>
 
-  <section class="does wrap" id="faz">
-    <h2>O que ela faz</h2>
-    <dl>
-      <div><dt>Anota sozinha</dt><dd>Registra as conversas do Claude Code, do Codex e do Antigravity neste computador. Projeto novo ganha uma ficha com objetivo, decisões e próximo passo.</dd></div>
-      <div><dt>Aprende o seu gosto</dt><dd>Quando você diz que algo ficou ótimo ou que não presta, isso vira uma experiência. Na vez seguinte, a IA sabe o que repetir e o que evitar.</dd></div>
-      <div><dt>Reúne um conselho</dt><dd>O Claude e o Codex dão opinião sobre o mesmo plano, criticam um ao outro, e o Claude, no papel de presidente, fecha a decisão.</dd></div>
-      <div><dt>Monta a sua biblioteca</dt><dd>Entregue um artigo, um link ou um PDF e peça para guardar. Ficam os aprendizados e a fonte, prontos para qualquer IA usar.</dd></div>
-      <div><dt>Mostra o que espera por você</dt><dd>Uma tela de pendências explica cada situação e o que acontece se você aprovar ou recusar. O que é óbvio ela resolve.</dd></div>
-      <div><dt>Projeta peças 3D, se você quiser</dt><dd>Uma extensão opcional ensina o Claude Code e o Codex a criar suportes, caixas e encaixes por medida, prontos para imprimir.</dd></div>
-    </dl>
+  <section class="does" id="faz">
+    <div class="wrap">
+      <h2>O que ela faz por você</h2>
+
+      <article class="feature">
+        <div><h3>Sabe onde cada projeto parou</h3><p>Todo projeto tem uma ficha com o próximo passo, as decisões e qual IA mexeu por último. Ela se atualiza com as conversas, sem você preencher nada.</p></div>
+        <img src="tela-sinapses.webp" alt="Tela Sinapses: o projeto Site da padaria, com o próximo passo e um pedido esperando o seu ok" width="1240" height="877" loading="lazy">
+      </article>
+
+      <article class="feature flip">
+        <div><h3>Só chama quando a decisão é sua</h3><p>Cada pendência explica a situação e o que acontece se você aprovar ou recusar. O que é óbvio, a ARTEMIS resolve sozinha.</p></div>
+        <img src="tela-pendencias.webp" alt="Tela Pendências: um pedido para publicar o site, com a explicação de aprovar e de recusar" width="1240" height="745" loading="lazy">
+      </article>
+
+      <article class="feature">
+        <div><h3>Reúne um conselho antes de você gastar tempo</h3><p>Entregue um plano. O Claude e o Codex opinam sem ver a resposta um do outro, depois se criticam, e o Claude, no papel de presidente, fecha a decisão.</p></div>
+        <div class="council">
+          <p class="plan"><b>O plano</b>Vender os bolos pela internet, com entrega no bairro.</p>
+          <p class="codex"><b>Codex, crítico técnico</b>Pagamento no site dá trabalho. Comece com o pedido pelo WhatsApp.</p>
+          <p class="claude"><b>Claude, estratégia e custo</b>Falta saber quantas entregas por dia compensam a gasolina.</p>
+          <p class="chair"><b>Decisão do presidente</b>Aprovar com mudanças: pedidos pelo WhatsApp e teste de duas semanas em três ruas.</p>
+        </div>
+      </article>
+
+      <dl class="more">
+        <div><dt>Aprende o seu gosto</dt><dd>Quando você diz que algo ficou ótimo ou não presta, a próxima IA sabe o que repetir e o que evitar.</dd></div>
+        <div><dt>Monta a sua biblioteca</dt><dd>Entregue um artigo, um link ou um PDF. Ficam os aprendizados e a fonte, para qualquer IA usar.</dd></div>
+        <div><dt>Instala habilidades prontas</dt><dd>Com um botão, o Claude Code e o Codex aprendem a lidar com Word, PDF, planilhas e apresentações.</dd></div>
+        <div><dt>Projeta peças 3D</dt><dd>Uma extensão opcional cria suportes, caixas e encaixes por medida, prontos para imprimir.</dd></div>
+      </dl>
+    </div>
   </section>
 
   <section class="where wrap" id="privacidade">
-    <h2>Onde ficam as suas conversas</h2>
-    <div class="where-text">
-      <p>Numa pasta sua, em arquivos de texto que você abre e lê sem a ARTEMIS. Ela pode ficar em Documentos ou numa nuvem que você já usa. A ARTEMIS não tem servidor próprio e não recebe nada do que você escreve.</p>
-      <p>Quem faz os resumos é o Claude ou o Codex da sua conta, usando o limite do seu plano. Por isso, uma conversa feita em um pode ser lida pelo outro na hora de resumir.</p>
-      <p>Antes de guardar, um filtro tira senhas, chaves, CPF, celular e e-mail que ele reconhece. Nenhum filtro acerta sempre, então evite escrever senhas nas conversas.</p>
+    <div class="head">
+      <h2>As suas conversas ficam com você</h2>
+      <p>A ARTEMIS não tem servidor próprio e não recebe nada do que você escreve.</p>
+    </div>
+    <div class="where-parts">
+      <div><h3>Numa pasta sua</h3><p>São arquivos de texto que você abre e lê mesmo sem a ARTEMIS. Podem ficar em Documentos ou numa nuvem que você já usa.</p></div>
+      <div><h3>Com as suas contas</h3><p>Quem resume é o seu Claude ou o seu Codex, dentro do limite do seu plano. Uma conversa feita em um pode ser lida pelo outro na hora de resumir.</p></div>
+      <div><h3>Com um filtro</h3><p>Antes de guardar, ele tira senhas, chaves, CPF, celular e e-mail que reconhece. Nenhum filtro acerta sempre, então evite escrever senhas.</p></div>
     </div>
   </section>
 
-  <section class="install" id="instalar">
-    <div class="wrap">
+  <div class="light">
+    <section class="install wrap" id="instalar">
       <h2>Como instalar</h2>
       <ol>
         <li><h3>Baixe e extraia</h3><p>Clique com o botão direito no arquivo baixado e escolha <b>Extrair tudo</b>.</p></li>
@@ -104,19 +144,25 @@
         <p><b>Você precisa de</b> Windows 11 ou Windows 10 de 64 bits, e do Claude Code ou do Codex instalado com a sua conta.</p>
         <a class="button" href="/baixar">Baixar para Windows</a>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="faq wrap" id="duvidas">
-    <h2>Dúvidas</h2>
-    <div>
-      <details><summary>Preciso saber programar?</summary><p>Não. A instalação é por botões, e no dia a dia você só conversa com as suas IAs.</p></details>
-      <details><summary>Funciona com o ChatGPT no site?</summary><p>O registro automático não. Ele vale para o Claude Code, o Codex e o Antigravity no computador. Conversas em sites e no celular ficam de fora.</p></details>
-      <details><summary>Os resumos podem errar?</summary><p>Podem, porque são feitos por uma IA. A cópia do texto da conversa fica na mesma pasta para você conferir.</p></details>
-      <details><summary>Dá para usar em dois computadores?</summary><p>Dá, com a memória numa pasta do Google Drive ou do OneDrive. Use um computador por vez, para a nuvem ter tempo de sincronizar.</p></details>
-      <details><summary>Como atualizo?</summary><p>Baixe a versão nova aqui e instale por cima. A memória e as configurações continuam.</p></details>
-      <details><summary>Como desinstalo?</summary><p>Em Aplicativos instalados, no Windows. A ligação com as IAs é desfeita, e a pasta da memória continua sua.</p></details>
-    </div>
+    <section class="faq wrap" id="duvidas">
+      <h2>Dúvidas</h2>
+      <div>
+        <details><summary>É gratuito?</summary><p>Por enquanto, sim: baixar e usar não custa nada. Não é permitido modificar nem redistribuir o programa. Os planos do Claude e do Codex são pagos à parte, para as empresas deles.</p></details>
+        <details><summary>Preciso saber programar?</summary><p>Não. A instalação é por botões, e no dia a dia você só conversa com as suas IAs.</p></details>
+        <details><summary>Funciona com o ChatGPT no site?</summary><p>O registro automático não. Ele vale para o Claude Code, o Codex e o Antigravity no computador. Conversas em sites e no celular ficam de fora.</p></details>
+        <details><summary>Os resumos podem errar?</summary><p>Podem, porque são feitos por uma IA. A cópia do texto da conversa fica na mesma pasta para você conferir.</p></details>
+        <details><summary>Dá para usar em dois computadores?</summary><p>Dá, com a memória numa pasta do Google Drive ou do OneDrive. Use um computador por vez, para a nuvem ter tempo de sincronizar.</p></details>
+        <details><summary>Como atualizo?</summary><p>Baixe a versão nova aqui e instale por cima. A memória e as configurações continuam.</p></details>
+        <details><summary>Como desinstalo?</summary><p>Em Aplicativos instalados, no Windows. A ligação com as IAs é desfeita, e a pasta da memória continua sua.</p></details>
+      </div>
+    </section>
+  </div>
+
+  <section class="last wrap">
+    <h2>Comece a próxima conversa do ponto certo</h2>
+    <a class="button" href="/baixar">Baixar para Windows</a>
   </section>
 </main>
 
@@ -125,5 +171,6 @@
   <p>Claude é marca da Anthropic, Codex é marca da OpenAI e Antigravity é marca do Google. A ARTEMIS não é ligada a essas empresas.</p>
 </footer>
 <script src="pagina.js" defer></script>
+<script src="esfera.js" defer></script>
 </body>
 </html>
